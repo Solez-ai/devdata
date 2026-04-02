@@ -1,0 +1,4 @@
+- [x] Brand assets (favicon and logos) are correctly linked and displayed in the app layout.
+- [x] API routes are accessible and return valid JSON responses.
+- [x] Documentation pages are accessible at `/docs` and render correctly.
+- [x] The main application landing page (`/`) displays the DevData branding and links to API/Docs.
