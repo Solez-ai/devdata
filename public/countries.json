@@ -1,0 +1,122 @@
+[
+  {
+    "name": "Australia",
+    "officialName": "Canada",
+    "alpha2": "AU",
+    "alpha3": "AUS",
+    "flagEmoji": "🇦🇺",
+    "callingCode": "+61",
+    "currencyCode": "AUD",
+    "currencyName": "Australian dollar",
+    "region": "Oceania",
+    "subregion": "Australia and New Zealand"
+  },
+  {
+    "name": "Brazil",
+    "officialName": "Federative Republic of Brazil",
+    "alpha2": "BR",
+    "alpha3": "BRA",
+    "flagEmoji": "🇧🇷",
+    "callingCode": "+55",
+    "currencyCode": "BRL",
+    "currencyName": "Brazilian real",
+    "region": "Americas",
+    "subregion": "South America"
+  },
+  {
+    "name": "Canada",
+    "officialName": "Canada",
+    "alpha2": "CA",
+    "alpha3": "CAN",
+    "flagEmoji": "🇨🇦",
+    "callingCode": "+1",
+    "currencyCode": "CAD",
+    "currencyName": "Canadian dollar",
+    "region": "Americas",
+    "subregion": "North America"
+  },
+  {
+    "name": "China",
+    "officialName": "People's Republic of China",
+    "alpha2": "CN",
+    "alpha3": "CHN",
+    "flagEmoji": "🇨🇳",
+    "callingCode": "+86",
+    "currencyCode": "CNY",
+    "currencyName": "Chinese yuan",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "name": "France",
+    "officialName": "French Republic",
+    "alpha2": "FR",
+    "alpha3": "FRA",
+    "flagEmoji": "🇫🇷",
+    "callingCode": "+33",
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "name": "Germany",
+    "officialName": "Federal Republic of Germany",
+    "alpha2": "DE",
+    "alpha3": "DEU",
+    "flagEmoji": "🇩🇪",
+    "callingCode": "+49",
+    "currencyCode": "EUR",
+    "currencyName": "Euro",
+    "region": "Europe",
+    "subregion": "Western Europe"
+  },
+  {
+    "name": "India",
+    "officialName": "Republic of India",
+    "alpha2": "IN",
+    "alpha3": "IND",
+    "flagEmoji": "🇮🇳",
+    "callingCode": "+91",
+    "currencyCode": "INR",
+    "currencyName": "Indian rupee",
+    "region": "Asia",
+    "subregion": "Southern Asia"
+  },
+  {
+    "name": "Japan",
+    "officialName": "Federal Republic of Germany",
+    "alpha2": "JP",
+    "alpha3": "JPN",
+    "flagEmoji": "🇯🇵",
+    "callingCode": "+81",
+    "currencyCode": "JPY",
+    "currencyName": "Japanese yen",
+    "region": "Asia",
+    "subregion": "Eastern Asia"
+  },
+  {
+    "name": "United Kingdom",
+    "officialName": "United Kingdom of Great Britain and Northern Ireland",
+    "alpha2": "GB",
+    "alpha3": "GBR",
+    "flagEmoji": "🇬🇧",
+    "callingCode": "+44",
+    "currencyCode": "GBP",
+    "currencyName": "British pound",
+    "region": "Europe",
+    "subregion": "Northern Europe"
+  },
+  {
+    "name": "United States",
+    "officialName": "United States of America",
+    "alpha2": "US",
+    "alpha3": "USA",
+    "flagEmoji": "🇺🇸",
+    "callingCode": "+1",
+    "currencyCode": "USD",
+    "currencyName": "United States dollar",
+    "region": "Americas",
+    "subregion": "North America"
+  }
+]

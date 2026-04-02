@@ -1,0 +1,27 @@
+[
+  {
+    "name": "sm",
+    "value": "640px",
+    "note": "Mobile devices (landscape)"
+  },
+  {
+    "name": "md",
+    "value": "768px",
+    "note": "Tablets (portrait)"
+  },
+  {
+    "name": "lg",
+    "value": "1024px",
+    "note": "Tablets (landscape) / Small laptops"
+  },
+  {
+    "name": "xl",
+    "value": "1280px",
+    "note": "Desktops / Laptops"
+  },
+  {
+    "name": "2xl",
+    "value": "1536px",
+    "note": "Large screens"
+  }
+]

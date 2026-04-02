@@ -1,0 +1,197 @@
+[
+  {
+    "name": "aliceblue",
+    "hex": "#f0f8ff",
+    "rgb": "rgb(240, 248, 255)"
+  },
+  {
+    "name": "antiquewhite",
+    "hex": "#faebd7",
+    "rgb": "rgb(250, 235, 215)"
+  },
+  {
+    "name": "aqua",
+    "hex": "#00ffff",
+    "rgb": "rgb(0, 255, 255)"
+  },
+  {
+    "name": "aquamarine",
+    "hex": "#7fffd4",
+    "rgb": "rgb(127, 255, 212)"
+  },
+  {
+    "name": "azure",
+    "hex": "#00ffff",
+    "rgb": "rgb(0, 255, 255)"
+  },
+  {
+    "name": "beige",
+    "hex": "#f5f5dc",
+    "rgb": "rgb(245, 245, 220)"
+  },
+  {
+    "name": "bisque",
+    "hex": "#ffe4c4",
+    "rgb": "rgb(255, 228, 196)"
+  },
+  {
+    "name": "black",
+    "hex": "#000000",
+    "rgb": "rgb(0, 0, 0)"
+  },
+  {
+    "name": "blanchedalmond",
+    "hex": "#ffebcd",
+    "rgb": "rgb(255, 235, 205)"
+  },
+  {
+    "name": "blue",
+    "hex": "#0000ff",
+    "rgb": "rgb(0, 0, 255)"
+  },
+  {
+    "name": "blueviolet",
+    "hex": "#8a2be2",
+    "rgb": "rgb(138, 43, 226)"
+  },
+  {
+    "name": "brown",
+    "hex": "#a52a2a",
+    "rgb": "rgb(165, 42, 42)"
+  },
+  {
+    "name": "coral",
+    "hex": "#ff7f50",
+    "rgb": "rgb(255, 127, 80)"
+  },
+  {
+    "name": "crimson",
+    "hex": "#dc143c",
+    "rgb": "rgb(220, 20, 60)"
+  },
+  {
+    "name": "cyan",
+    "hex": "#00ffff",
+    "rgb": "rgb(0, 255, 255)"
+  },
+  {
+    "name": "darkblue",
+    "hex": "#00008b",
+    "rgb": "rgb(0, 0, 139)"
+  },
+  {
+    "name": "darkcyan",
+    "hex": "#008b8b",
+    "rgb": "rgb(0, 139, 139)"
+  },
+  {
+    "name": "darkgoldenrod",
+    "hex": "#b8860b",
+    "rgb": "rgb(184, 134, 11)"
+  },
+  {
+    "name": "darkgray",
+    "hex": "#a9a9a9",
+    "rgb": "rgb(169, 169, 169)"
+  },
+  {
+    "name": "darkgreen",
+    "hex": "#006400",
+    "rgb": "rgb(0, 100, 0)"
+  },
+  {
+    "name": "gold",
+    "hex": "#ffd700",
+    "rgb": "rgb(255, 215, 0)"
+  },
+  {
+    "name": "goldenrod",
+    "hex": "#daa520",
+    "rgb": "rgb(218, 165, 32)"
+  },
+  {
+    "name": "gray",
+    "hex": "#808080",
+    "rgb": "rgb(128, 128, 128)"
+  },
+  {
+    "name": "green",
+    "hex": "#008000",
+    "rgb": "rgb(0, 128, 0)"
+  },
+  {
+    "name": "indigo",
+    "hex": "#4b0082",
+    "rgb": "rgb(75, 0, 130)"
+  },
+  {
+    "name": "ivory",
+    "hex": "#fffff0",
+    "rgb": "rgb(255, 255, 240)"
+  },
+  {
+    "name": "khaki",
+    "hex": "#f0e68c",
+    "rgb": "rgb(240, 230, 140)"
+  },
+  {
+    "name": "lavender",
+    "hex": "#e6e6fa",
+    "rgb": "rgb(230, 230, 250)"
+  },
+  {
+    "name": "navy",
+    "hex": "#000080",
+    "rgb": "rgb(0, 0, 128)"
+  },
+  {
+    "name": "olive",
+    "hex": "#808000",
+    "rgb": "rgb(128, 128, 0)"
+  },
+  {
+    "name": "orange",
+    "hex": "#ffa500",
+    "rgb": "rgb(255, 165, 0)"
+  },
+  {
+    "name": "pink",
+    "hex": "#ffc0cb",
+    "rgb": "rgb(255, 192, 203)"
+  },
+  {
+    "name": "purple",
+    "hex": "#800080",
+    "rgb": "rgb(128, 0, 128)"
+  },
+  {
+    "name": "red",
+    "hex": "#ff0000",
+    "rgb": "rgb(255, 0, 0)"
+  },
+  {
+    "name": "silver",
+    "hex": "#c0c0c0",
+    "rgb": "rgb(192, 192, 192)"
+  },
+  {
+    "name": "teal",
+    "hex": "#008080",
+    "rgb": "rgb(0, 128, 128)"
+  },
+  {
+    "name": "violet",
+    "hex": "#ee82ee",
+    "rgb": "rgb(238, 130, 238)"
+  },
+  {
+    "name": "white",
+    "hex": "#ffffff",
+    "rgb": "rgb(255, 255, 255)"
+  },
+  {
+    "name": "yellow",
+    "hex": "#ffff00",
+    "rgb": "rgb(255, 255, 0)"
+  }
+]

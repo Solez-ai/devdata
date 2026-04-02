@@ -1,0 +1,27 @@
+[
+  {
+    "language": "en",
+    "variant": "short",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit."
+  },
+  {
+    "language": "en",
+    "variant": "medium",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
+  },
+  {
+    "language": "en",
+    "variant": "long",
+    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum."
+  },
+  {
+    "language": "es",
+    "variant": "medium",
+    "text": "El veloz murciélago hindú comía feliz cardillo y kiwi. La cigüeña tocaba el saxofón detrás del palenque de paja. Quiere la boca exhausta vid, kiwi, piña y fugaz jamón."
+  },
+  {
+    "language": "fr",
+    "variant": "medium",
+    "text": "Voix ambiguë d'un cœur qui au zéphyr préfère les jattes de kiwis. Portez ce vieux whisky au juge blond qui fume. La queue en trompette, le petit chien de monsieur le juge a failli me mordre."
+  }
+]

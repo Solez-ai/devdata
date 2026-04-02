@@ -1,0 +1,132 @@
+[
+  {
+    "name": "home",
+    "tags": [
+      "house",
+      "building",
+      "estate"
+    ],
+    "category": "navigation",
+    "aliases": [
+      "house"
+    ]
+  },
+  {
+    "name": "search",
+    "tags": [
+      "find",
+      "magnifying",
+      "glass",
+      "look"
+    ],
+    "category": "navigation",
+    "aliases": [
+      "magnifier"
+    ]
+  },
+  {
+    "name": "settings",
+    "tags": [
+      "cog",
+      "gear",
+      "preferences",
+      "options"
+    ],
+    "category": "system",
+    "aliases": [
+      "gear"
+    ]
+  },
+  {
+    "name": "user",
+    "tags": [
+      "person",
+      "profile",
+      "account",
+      "avatar"
+    ],
+    "category": "users",
+    "aliases": [
+      "person"
+    ]
+  },
+  {
+    "name": "mail",
+    "tags": [
+      "envelope",
+      "email",
+      "message",
+      "letter"
+    ],
+    "category": "communication",
+    "aliases": [
+      "envelope"
+    ]
+  },
+  {
+    "name": "bell",
+    "tags": [
+      "notification",
+      "alert",
+      "alarm",
+      "sound"
+    ],
+    "category": "system",
+    "aliases": [
+      "notification"
+    ]
+  },
+  {
+    "name": "heart",
+    "tags": [
+      "love",
+      "like",
+      "favorite",
+      "romance"
+    ],
+    "category": "ui",
+    "aliases": [
+      "like"
+    ]
+  },
+  {
+    "name": "star",
+    "tags": [
+      "favorite",
+      "bookmark",
+      "rating",
+      "score"
+    ],
+    "category": "ui",
+    "aliases": [
+      "favorite"
+    ]
+  },
+  {
+    "name": "check",
+    "tags": [
+      "tick",
+      "success",
+      "done",
+      "confirm"
+    ],
+    "category": "system",
+    "aliases": [
+      "tick"
+    ]
+  },
+  {
+    "name": "x",
+    "tags": [
+      "close",
+      "cancel",
+      "remove",
+      "delete",
+      "error"
+    ],
+    "category": "system",
+    "aliases": [
+      "close"
+    ]
+  }
+]

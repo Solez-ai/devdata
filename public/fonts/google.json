@@ -1,0 +1,153 @@
+[
+  {
+    "family": "Roboto",
+    "category": "sans-serif",
+    "variants": [
+      "300",
+      "regular",
+      "500",
+      "700"
+    ],
+    "subsets": [
+      "latin",
+      "cyrillic",
+      "greek"
+    ]
+  },
+  {
+    "family": "Open Sans",
+    "category": "sans-serif",
+    "variants": [
+      "300",
+      "regular",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin",
+      "cyrillic",
+      "greek"
+    ]
+  },
+  {
+    "family": "Lato",
+    "category": "sans-serif",
+    "variants": [
+      "100",
+      "300",
+      "regular",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  },
+  {
+    "family": "Montserrat",
+    "category": "sans-serif",
+    "variants": [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  },
+  {
+    "family": "Inter",
+    "category": "sans-serif",
+    "variants": [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700",
+      "800",
+      "900"
+    ],
+    "subsets": [
+      "latin",
+      "cyrillic"
+    ]
+  },
+  {
+    "family": "Merriweather",
+    "category": "sans-serif",
+    "variants": [
+      "300",
+      "regular",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  },
+  {
+    "family": "Playfair Display",
+    "category": "serif",
+    "variants": [
+      "regular",
+      "500",
+      "700",
+      "900"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  },
+  {
+    "family": "Lora",
+    "category": "serif",
+    "variants": [
+      "regular",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  },
+  {
+    "family": "Fira Code",
+    "category": "monospace",
+    "variants": [
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700"
+    ],
+    "subsets": [
+      "latin"
+    ]
+  },
+  {
+    "family": "JetBrains Mono",
+    "category": "monospace",
+    "variants": [
+      "100",
+      "200",
+      "300",
+      "regular",
+      "500",
+      "600",
+      "700",
+      "800"
+    ],
+    "subsets": [
+      "latin",
+      "cyrillic"
+    ]
+  }
+]
